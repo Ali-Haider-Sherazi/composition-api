@@ -6,6 +6,8 @@ declare global {
   interface Window {
     Vue: VueConstructor
   }
+  const __DEV__: boolean
+  const __VERSION__: string
 }
 
 declare module 'vue/types/vue' {
